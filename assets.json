@@ -1,0 +1,199 @@
+{
+  "version": "1.0.0",
+  "canvas": {
+    "characters": [
+      1024,
+      1024
+    ],
+    "items": [
+      512,
+      512
+    ],
+    "effects": [
+      512,
+      512
+    ]
+  },
+  "character_anchor": {
+    "x": 512,
+    "y": 940,
+    "eye_line_y": 490,
+    "units": "px"
+  },
+  "assets": [
+    {
+      "path": "assets/characters/lawyer_default.png",
+      "category": "characters",
+      "width": 1024,
+      "height": 1024,
+      "name_ja": "ふつう",
+      "usage": "待機・通常の会話",
+      "anchor": {
+        "x": 512,
+        "y": 940
+      },
+      "eye_line_y": 490
+    },
+    {
+      "path": "assets/characters/lawyer_thinking.png",
+      "category": "characters",
+      "width": 1024,
+      "height": 1024,
+      "name_ja": "考える（推理中）",
+      "usage": "問題を考える・推理中",
+      "anchor": {
+        "x": 512,
+        "y": 940
+      },
+      "eye_line_y": 490
+    },
+    {
+      "path": "assets/characters/lawyer_idea.png",
+      "category": "characters",
+      "width": 1024,
+      "height": 1024,
+      "name_ja": "ヒラメキ！（解決の糸口）",
+      "usage": "正解・ヒント・ひらめき",
+      "anchor": {
+        "x": 512,
+        "y": 940
+      },
+      "eye_line_y": 490
+    },
+    {
+      "path": "assets/characters/lawyer_happy.png",
+      "category": "characters",
+      "width": 1024,
+      "height": 1024,
+      "name_ja": "うれしい！",
+      "usage": "正解・成功・喜び",
+      "anchor": {
+        "x": 512,
+        "y": 940
+      },
+      "eye_line_y": 490
+    },
+    {
+      "path": "assets/characters/lawyer_determined.png",
+      "category": "characters",
+      "width": 1024,
+      "height": 1024,
+      "name_ja": "がんばる！",
+      "usage": "挑戦・集中・再挑戦",
+      "anchor": {
+        "x": 512,
+        "y": 940
+      },
+      "eye_line_y": 490
+    },
+    {
+      "path": "assets/characters/lawyer_surprised.png",
+      "category": "characters",
+      "width": 1024,
+      "height": 1024,
+      "name_ja": "はっ！（気づいた！）",
+      "usage": "驚き・発見",
+      "anchor": {
+        "x": 512,
+        "y": 940
+      },
+      "eye_line_y": 490
+    },
+    {
+      "path": "assets/items/lawyer_badge.png",
+      "category": "items",
+      "width": 512,
+      "height": 512,
+      "name_ja": "弁護士バッジ",
+      "usage": "証拠・プロフィール・弁護士の象徴"
+    },
+    {
+      "path": "assets/items/swiss_mug.png",
+      "category": "items",
+      "width": 512,
+      "height": 512,
+      "name_ja": "スイス",
+      "usage": "スイスのマグカップ・アイテム"
+    },
+    {
+      "path": "assets/items/kitten.png",
+      "category": "items",
+      "width": 512,
+      "height": 512,
+      "name_ja": "こねこ",
+      "usage": "動物・回文クイズ"
+    },
+    {
+      "path": "assets/items/newspaper.png",
+      "category": "items",
+      "width": 512,
+      "height": 512,
+      "name_ja": "しんぶんし",
+      "usage": "新聞・手がかり・回文クイズ"
+    },
+    {
+      "path": "assets/items/tomato.png",
+      "category": "items",
+      "width": 512,
+      "height": 512,
+      "name_ja": "トマト",
+      "usage": "食べ物・回文クイズ"
+    },
+    {
+      "path": "assets/items/woodpecker.png",
+      "category": "items",
+      "width": 512,
+      "height": 512,
+      "name_ja": "キツツキ",
+      "usage": "動物・回文クイズ"
+    },
+    {
+      "path": "assets/effects/lightbulb.png",
+      "category": "effects",
+      "width": 512,
+      "height": 512,
+      "name_ja": "電球",
+      "usage": "ひらめき・ヒント"
+    },
+    {
+      "path": "assets/effects/sparkle.png",
+      "category": "effects",
+      "width": 512,
+      "height": 512,
+      "name_ja": "キラキラ",
+      "usage": "正解・金属の輝き"
+    },
+    {
+      "path": "assets/effects/exclamation.png",
+      "category": "effects",
+      "width": 512,
+      "height": 512,
+      "name_ja": "感嘆符",
+      "usage": "驚き・注意"
+    },
+    {
+      "path": "assets/effects/attention_rays.png",
+      "category": "effects",
+      "width": 512,
+      "height": 512,
+      "name_ja": "ひらめき線",
+      "usage": "注目・強調"
+    },
+    {
+      "path": "assets/effects/thought_bubble.png",
+      "category": "effects",
+      "width": 512,
+      "height": 512,
+      "name_ja": "考え中の吹き出し",
+      "usage": "思考・待機"
+    },
+    {
+      "path": "assets/effects/determination_rays.png",
+      "category": "effects",
+      "width": 512,
+      "height": 512,
+      "name_ja": "気合い線",
+      "usage": "集中・挑戦"
+    }
+  ]
+}
