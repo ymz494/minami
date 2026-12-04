@@ -4,8 +4,8 @@
 若浏览器不支持本地存储，仍能答题，但关闭后可能无法保存进度。
 
 题库修改方式：
-1. 页面右上角「题库设置」可编辑 JSON、导入 questions.json、导出自定义题库或恢复原版。
-2. 开发者可直接编辑 questions.js 中 window.QUIZ_QUESTIONS 数组。JSON 文件供导入使用；直接修改 JSON 不会自动更新 JS。
+1. 页面右上角「题库设置」可编辑 JSON、导入 data/questions.json、导出自定义题库或恢复原版。
+2. 开发者可直接编辑 data/questions.js 中 window.QUIZ_QUESTIONS 数组。JSON 文件供导入使用；直接修改 JSON 不会自动更新 JS。
 3. 每题字段：id（唯一）、category（章节）、title（标题）、question（题干）、options（选项数组）、answer（正确选项下标，从0开始）、explanation（解释）。例：漢字（かんじ）自动渲染为振假名。
 4. 修改 JS 后如仍显示以前保存的自定义题库，请打开题库设置并恢复原题库后应用。
 
